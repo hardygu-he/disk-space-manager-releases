@@ -4,11 +4,16 @@ Windows 磁盘空间分析与清理工具（Rust 扫描引擎 + Electron 界面�
 
 ## 下载
 
-v0.4.0 计划于 2026-12-04 发布，届时见本仓库 Releases 页面。当前暂无可用下载。
+- 最新版本：v0.4.0（2026-12-01 发布，未签名测试版）
+- 下载页：https://github.com/hardygu-he/disk-space-manager-releases/releases/tag/v0.4.0
+- 安装包文件名：`disk-space-manager-0.4.0-setup.exe`，81,019,927 B
+- SHA256：`5ECBDD575D1EE103492686486C6418559B8E9A18140829921E52D39E9E407A9F`
+- 下载后请用 `Get-FileHash <安装包> -Algorithm SHA256` 核对；SHA256 不符请勿安装
+- 详细说明见 [docs/install.md](docs/install.md)
 
 ## 版本与签名口径
 
-- v0.4.0 为未签名测试版，Windows SmartScreen 会提示"未知发布者"；下载后请核对 Release 页面给出的 SHA256。
+- v0.4.0 为未签名测试版，Windows SmartScreen 会提示"未知发布者"，确认来源后可选择"仍要运行"；务必核对上面的 SHA256。
 - 计划在 OV 代码签名证书到位后发布 v0.4.1 签名版。
 - 除对应版本的 Authenticode 状态为 Valid 外，本仓库不会使用"正式签名版"等表述。
 
